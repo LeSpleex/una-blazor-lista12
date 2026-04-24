@@ -1,0 +1,29 @@
+@using Microsoft.AspNetCore.Components
+<div style="border:1px solid #ccc; padding:15px; margin:10px; border-radius:10px;">
+    <h3>@NomeAcao</h3>
+
+    <p style="color:@CorTexto;">
+        Total: @total pontos
+    </p>
+
+    <button @onclick="Incrementar">
+        Registrar ação (+@Peso)
+    </button>
+</div>
+
+@code {
+    [Parameter]
+    public string NomeAcao { get; set; }
+
+    [Parameter]
+    public int Peso { get; set; }
+
+    private int total = 0;
+
+    private void Incrementar()
+    {
+        total += Peso;
+    }
+
+    private string CorTexto => total >= 50 ? "green" : "black";
+}
