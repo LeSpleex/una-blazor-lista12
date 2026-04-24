@@ -6,10 +6,10 @@ RA: 325224575
 Curso: ADS
 
 ## 🧠 Heurísticas de Nielsen aplicadas
-1. Visibilidade do Status do Sistema
+1. Visibilidade do Status do Sistema:
 O contador é atualizado em tempo real após cada clique.
 
-2. Feedback imediato
+2. Feedback imediato:
 O botão fornece resposta instantânea ao usuário ao registrar a ação.
 
 ## ⚙️ Guia de Execução
